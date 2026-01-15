@@ -6,8 +6,8 @@ const int output16 = 16;
 const int output17 = 17; // Renomeei para 17 para evitar confusão (antes era output4)
 
 // Credenciais WiFi
-const char* ssid = "brisa-aTOCA";
-const char* password = "meDa1real";
+const char* ssid = "";
+const char* password = "";
 
 WiFiServer server(80);
 
