@@ -1,0 +1,183 @@
+/*
+Cores
+#EB771C
+#EBB013
+#EB9613
+#EB6330
+#EBCE2D
+#EBB461
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet">
+.rampart-one-regular {
+  font-family: "Rampart One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.alfa-slab-one-regular {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.honk-<uniquifier> {
+  font-family: "Honk", system-ui;   
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 15,
+    "SHLN" 50;
+}
+
+
+
+*/
+
+*{ 
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header{
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    
+}
+.Text_Project{
+
+    width: 550px;
+    font-size: 30px;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255,0.2);
+    text-align: center;
+    color: #000000;
+    font-family: "Honk", system-ui;
+    border-radius: 50px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;    
+    backdrop-filter: blur(15px);
+}
+main{
+    width: 100%;
+    height:100vh;
+    background-image: url(../img/img.jpg);
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container_main{
+    width: 500px;
+    height: 400px;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 10px;
+    padding: 30px 40px;
+    color: white; 
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;     
+    backdrop-filter: blur(15px);
+}
+.container_main h1{
+    font-family: "Honk", system-ui;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.container_main button{
+    font-family: "Honk", system-ui;
+    width: 100%;
+    padding: 15px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color:black;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.container_main button:hover{
+    background-color: #532353;
+    transition: 0.5s;
+}
+.barraPWM {
+    width: 100%;
+    height: 30px;
+    font-family: "Honk", system-ui;
+    font-size: 30px;
+    text-align: center;
+    align-items: center;
+}  
+.barraPWM input[type="range"] {
+    -webkit-appearance: none;
+    width: 65%;
+    height: px;
+    background: #d875d8;
+    border-radius: 5px;
+    outline: none;
+    opacity: 0.7;
+    -webkit-transition: .2s;
+    transition: opacity .2s;
+}
+
+footer{
+
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.Text_footer{
+    
+    width: 550px;
+    font-size: 30px;
+    background-color: transparent;
+    border: 2px solid rgba(255,255,255,0.2);
+    text-align: center;
+    color: #000000;
+    font-family: "Honk", system-ui;
+    border-radius: 50px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;  
+    backdrop-filter: blur(15px);
+}
+
+.speaker-icon {
+        position: fixed;       /* Fixa na tela mesmo se rolar */
+        bottom: 20px;          /* Distância do fundo */
+        right: 20px;           /* Distância da direita */
+        background: none;      /* Sem fundo */
+        border: none;          /* Sem borda */
+        cursor: pointer;       /* Mãozinha ao passar o mouse */
+        padding: 0;
+        outline: none;
+        z-index: 1000;         /* Garante que fique por cima de tudo */
+        
+        /* Cor do ícone (Amarelo do seu tema) */
+        fill: #ffcc00;         
+        filter: drop-shadow(2px 2px 2px rgba(0,0,0,0.8)); /* Sombra para destacar */
+        transition: transform 0.2s; /* Animação suave */
+}
+
+.speaker-icon:hover {
+        transform: scale(1.1); /* Aumenta um pouco ao passar o mouse */
+}
+    
+.speaker-icon:active {
+        transform: scale(0.9); /* Diminui ao clicar */
+}
+
