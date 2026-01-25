@@ -1,0 +1,267 @@
+/*
+Cores
+#EB771C
+#EBB013
+#EB9613
+#EB6330
+#EBCE2D
+#EBB461
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rampart+One&display=swap" rel="stylesheet">
+.rampart-one-regular {
+  font-family: "Rampart One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.alfa-slab-one-regular {
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.honk-<uniquifier> {
+  font-family: "Honk", system-ui;   
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 15,
+    "SHLN" 50;
+}
+
+
+
+*/
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 8vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.Text_footer {
+  width: auto;
+  height: auto;
+  font-size: 35px;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  color: #000000;
+  font-family: "Honk", system-ui;
+  border-radius: 50px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+  backdrop-filter: blur(15px);
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+  background-image: url(../img/img.jpg);
+  
+  /* 1. Ajuste o tamanho para que a imagem se repita */
+  background-size: auto 100%; 
+  background-repeat: repeat-x;
+  
+  /* 2. Centralização do conteúdo (seu código original) */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+  /* 3. A animação */
+  animation: carrosselFundo 400s linear infinite;
+}
+
+@keyframes carrosselFundo {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    /* Move a posição horizontal em pixels ou 100% */
+    background-position: -10000px 0; 
+  }
+}
+.container_main {
+  width: 500px;
+  height: 700px;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 30px 40px;
+  color: white;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+  backdrop-filter: blur(15px);
+}
+.container_main h1 {
+  font-family: "Honk", system-ui;
+  font-size: 50px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.form_login {
+  width: 100%;
+  height: 550px;
+  
+}
+#nameUser {
+  max-height: 0;
+  overflow: hidden;
+  /* Adicione 'transition' para todas as propriedades que o JS vai mudar */
+  transition:
+    max-height 0.5s ease-in-out,
+    margin 0.5s ease-in-out;
+}
+.input_box {
+  position: relative;
+  margin-bottom: 20px;
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  height: 50px;
+  margin: 30px 0;
+  border-radius: 50px;
+  max-height: 65px;
+  transition: max-height 0.5s;
+  overflow: hidden;
+}
+.input_box input {
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 20px 10px 20px 50px;
+  color: white;
+  font-size: 20px;
+}
+.input_box input::placeholder {
+  color: white;
+}
+.input_box i {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: white;
+}
+.nameUser {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  color: white;
+  max-height: 65px;
+  transition: max-height 0.5s;
+  overflow: hidden;
+}
+.Confirmar_acesso {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+  height: auto;
+  position: relative;
+  padding: 0px;
+  margin: 0px;
+}
+.Confirmar_acesso button:hover {
+  cursor: pointer;
+  background-color:#532353;
+  transition: 0.5s;
+}
+
+.lembrar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: 18px;
+  padding: 0px 10px;
+}
+.lembrar label input {
+  margin-right: 15px;
+  accent-color: white;
+  cursor: pointer;
+}
+.lembrar a {
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+.container_main .bx bx-lock-alt,
+.container_main .bx bx-user {
+  position: absolute;
+  margin-left: 10px;
+  margin-top: 12px;
+  font-size: 24px;
+  color: white;
+}
+.button_login {
+  margin-top: 20px;
+  text-align: center;
+}
+.icones_de_Login {
+  display: flex;
+  margin-top: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 60px;
+  width: 100%;
+}
+.icones_de_Login a {
+  text-decoration: none;
+  color: white;
+  font-size: 50px;
+}
+.icones_de_Login a:hover {
+  cursor: pointer;
+  color: #532353;
+  transition: 0.5s;
+  transform: scale(2);
+  
+}
+
+.container_main button {
+  font-family: "Honk", system-ui;
+  width: 35%;
+  padding: 5px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  background-position: center;
+  justify-content: space-between;
+}
+
+.container_main .disable {
+  background-color: #532353;
+  transition: 0.5s;
+  cursor: not-allowed;
+}
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

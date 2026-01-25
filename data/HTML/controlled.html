@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IHM</title>
+    <link rel="stylesheet" href="styles.css">
+  
+    <script defer src="js/jquery-2.2.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script defer src="https://www.gstatic.com/firebasejs/3.3.0/firebase.js"></script>
+    <script src="script/apps.js" defer></script>
+    <script src="script.js" defer></script> 
+    
+    
+    <link rel = "icon" type="image/png" href="../img/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Honk:MORF@15&family=Rampart+One&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <h1   class="Text_Project">Webserve ESP32 devkit1 - IHM WEB</h1>
+    </header>
+    <main>
+        <div class="container_main">
+            <form action="">
+            <h1 class="">Controle do LED</h1>
+            <button class="button" id="btn-led-1">1 LED OFF</button>
+            <button class="button" id="btn-led-2">2 LED OFF</button>    
+            <div class="barraPWM" class="PWMLED">
+                <label for="pwm">LED (PWM): </label>
+                <input class= "slider" type="range" id="pwm" name="pwm" min="0" max="255" value="0" onchange="updateSliderpwm(this)">
+                <span id="pwm-value">0</span>
+            </div>
+            </form> 
+        </div>
+    </main>
+    <footer>
+        <h1   class="Text_footer">I'm just learning from my mistakes!!</h1>
+        <audio id="meuAudio" autoplay loop>
+            <source src="https://github.com/LucasGoncalo/ESP32-WIFI-SERVE---PLATFORMIO/raw/refs/heads/main/data/LETRA%20-%20Poesia%20Ac%C3%BAstica%202%20-%20Sobre%20N%C3%B3s%20-%20Delacruz.mp3" type="audio/mpeg">
+        </audio>
+
+        <button id="btnSpeaker" class="speaker-icon" onclick="toggleAudio()">
+            <svg viewBox="0 0 24 24" width="40" height="40">
+                <path id="iconPath" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+            </svg>
+        </button>
+    </footer>
+</body>
+</html>
