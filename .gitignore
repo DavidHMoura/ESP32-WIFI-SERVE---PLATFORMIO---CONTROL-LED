@@ -5,3 +5,8 @@ node_modules/
 .vscode/launch.json
 .vscode/ipch
 .node_modules"node_modules/" 
+
+# Secrets locais
+src/wifi_credencial.h
+src/firebase_config.h
+data/script/firebase_config.js
